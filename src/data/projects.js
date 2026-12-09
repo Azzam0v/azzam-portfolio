@@ -243,7 +243,7 @@ export const softwareProjects = [
       ["#7", "meilleur rang mondial sur MinecraftPocket-Servers"],
       ["10 000+", "joueurs accueillis"],
       ["200", "joueurs simultanés au maximum"],
-      ["30 000 $+", "de chiffre d’affaires"],
+      ["31 000 $+", "de chiffre d’affaires"],
     ],
     challenges: [
       [
