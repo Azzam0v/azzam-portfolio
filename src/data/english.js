@@ -614,6 +614,10 @@ export const english = {
     "players, up to 200 online at once",
   "32 000 $+": "CA$32,000+",
   "de chiffre d’affaires": "in revenue",
+  "63 %": "63%",
+  "des acheteurs reviennent acheter": "repeat-purchase rate",
+  "24,62 €": "€24.62",
+  "de panier moyen": "average payment",
   "7e mondial": "#7 worldwide",
   "et 2e en France": "and #2 in France",
   "Réseau multi-serveurs derrière un proxy : données, monnaie et grades partagés en MySQL, messagerie entre serveurs et matchmaking des mini-jeux.":
