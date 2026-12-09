@@ -245,7 +245,7 @@ export const softwareProjects = [
       ["200", "joueurs simultanés au maximum"],
       ["32 000 $+", "de chiffre d’affaires"],
       ["63 %", "des acheteurs reviennent acheter"],
-      ["24,62 €", "de panier moyen"],
+      ["29,08 €", "de panier moyen"],
     ],
     challenges: [
       [

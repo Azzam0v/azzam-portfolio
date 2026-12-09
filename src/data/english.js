@@ -616,7 +616,7 @@ export const english = {
   "de chiffre d’affaires": "in revenue",
   "63 %": "63%",
   "des acheteurs reviennent acheter": "repeat-purchase rate",
-  "24,62 €": "€24.62",
+  "29,08 €": "€29.08",
   "de panier moyen": "average payment",
   "7e mondial": "#7 worldwide",
   "et 2e en France": "and #2 in France",
