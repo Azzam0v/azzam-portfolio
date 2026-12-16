@@ -906,4 +906,38 @@ export const english = {
     "My tests run on synthetic data, so the team can rerun them safely, and my tools' reports contain only IDs and counts.",
   "03 / DU TEXTE LIBRE À L’ANALYSE":
     "03 / FROM FREE TEXT TO ANALYSIS",
+  "Pipeline de bout en bout":
+    "End-to-end pipeline",
+  "Plus de 10 corrections (générateur de données synthétiques, imports, cas de tableaux vides) pour faire tourner de bout en bout le pipeline de qualité des données en 8 étapes de l’équipe, fusionnées après revue.":
+    "10+ fixes (synthetic data generator, imports, empty-table cases) to get the team's 8-stage data-quality pipeline running end to end, merged after review.",
+  "Intégrité des lignes":
+    "Row integrity",
+  "Vérificateur qui suit chaque ligne des 6 fichiers sources à travers 3 étapes et détecte 4 types d’erreurs, couvert par 9 tests pytest et présenté en démo à la responsable du pipeline.":
+    "A checker that follows every row from 6 source files through 3 stages and catches 4 kinds of errors, covered by 9 pytest tests and demoed to the pipeline owner.",
+  "Accès aux données partagé":
+    "Shared data access",
+  "Passage du pipeline à une bibliothèque d’accès aux données commune : un adaptateur de 84 lignes remplace un module de 589 lignes, sans toucher aux 175 appels, avec 45 fichiers sur 45 identiques au bit près.":
+    "Moved the pipeline onto a shared data access library: an 84-line adapter replaces a 589-line module without touching the 175 call sites, with 45 of 45 output files byte-identical.",
+  "Pipeline qui transforme 71 fichiers Word, PDF et PowerPoint en une table de 66 histoires uniques, anonymisée avec spaCy, et remplace environ 40 heures de lecture manuelle ; puis analyse de l’Année 3 et recommandations.":
+    "A pipeline that turns 71 Word, PDF and PowerPoint files into a table of 66 unique stories, anonymized with spaCy, replacing about 40 hours of manual reading; then the Year 3 analysis and recommendations.",
+  "03 / CHANGER LA FONDATION SANS RIEN CASSER":
+    "03 / CHANGING THE FOUNDATION WITHOUT BREAKING ANYTHING",
+  "Remplacer la couche d’accès aux données, à résultat identique.":
+    "Replacing the data access layer, with identical results.",
+  "La lecture et l’écriture des fichiers, en local comme dans Fabric, étaient codées dans un module interne de 589 lignes. L’équipe venait de les sortir dans une bibliothèque commune, réutilisable par d’autres projets, et le pipeline devait l’adopter sans rien changer à ses résultats.":
+    "Reading and writing files, locally and in Fabric, lived in a 589-line internal module. The team had just moved this into a shared library other projects could reuse, and the pipeline had to adopt it without changing any of its results.",
+  "Un adaptateur de 84 lignes qui garde la même interface que l’ancien module, pour que les 175 appels du pipeline restent inchangés. J’ai aussi corrigé l’installation du dépôt partagé et documenté les dépendances.":
+    "An 84-line adapter that keeps the old module's interface, so the pipeline's 175 call sites stay unchanged. I also fixed the shared repository's installation and documented the dependencies.",
+  "Comparées à une exécution de référence, les 45 sorties et les 13 classeurs Excel sont identiques au bit près, et les 12 tests passent. Le changement a été proposé en revue avec une description complète.":
+    "Compared with a reference run, all 45 outputs and 13 Excel workbooks are byte-identical, and all 12 tests pass. The change went up for review with a full description.",
+  "04 / DU TEXTE LIBRE À L’ANALYSE":
+    "04 / FROM FREE TEXT TO ANALYSIS",
+  "05 / TRAVAILLER AVEC DES DONNÉES PROTÉGÉES":
+    "05 / WORKING WITH PROTECTED DATA",
+  "66 histoires uniques et anonymisées, environ 40 heures de lecture manuelle remplacées par une relance de quelques minutes, et l’analyse de l’Année 3 : 7 constats, des graphiques et 4 recommandations pour un format de rapport standard, présentés à ma gestionnaire.":
+    "66 unique, anonymized stories, about 40 hours of manual reading replaced by a rerun of a few minutes, and the Year 3 analysis: 7 findings, charts and 4 recommendations for a standard reporting format, presented to my manager.",
+  "Mes tests reposent sur des données synthétiques, pour que l’équipe puisse les relancer sans risque. Pour préparer l’extracteur Fabric, j’ai exploré les tables en lecture seule, par leur catalogue uniquement, sans jamais afficher de lignes.":
+    "My tests run on synthetic data, so the team can rerun them safely. To prepare the Fabric extractor, I explored the tables read-only, through their catalog alone, without ever displaying rows.",
+  "Terminer l’extracteur qui lit les rapports dans les couches bronze et silver de Fabric (les 67 mesures d’un des deux rapports sont déjà retrouvées), réécrire deux étapes en PySpark en comparant résultats et temps avec pandas, et laisser un document de passation complet.":
+    "Finish the extractor that reads the reports from Fabric's bronze and silver layers (all 67 measures of one of the two reports are already mapped), rewrite two stages in PySpark while comparing results and runtimes with pandas, and leave a complete handoff document.",
 };

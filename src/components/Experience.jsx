@@ -36,12 +36,20 @@ const aacContributions = [
     "Correspondance de 156 champs des anciens rapports IBM Cognos avec 711 colonnes Microsoft Fabric, dont 82 % trouvés automatiquement par un script de correspondance approximative.",
   ],
   [
-    "Intégrité du pipeline principal",
-    "Vérificateur de traçabilité des lignes, couvert par 9 tests pytest, pour le pipeline de qualité des données en 8 étapes de l’équipe, et correction des bugs qui bloquaient ses exécutions sur données synthétiques.",
+    "Pipeline de bout en bout",
+    "Plus de 10 corrections (générateur de données synthétiques, imports, cas de tableaux vides) pour faire tourner de bout en bout le pipeline de qualité des données en 8 étapes de l’équipe, fusionnées après revue.",
+  ],
+  [
+    "Intégrité des lignes",
+    "Vérificateur qui suit chaque ligne des 6 fichiers sources à travers 3 étapes et détecte 4 types d’erreurs, couvert par 9 tests pytest et présenté en démo à la responsable du pipeline.",
+  ],
+  [
+    "Accès aux données partagé",
+    "Passage du pipeline à une bibliothèque d’accès aux données commune : un adaptateur de 84 lignes remplace un module de 589 lignes, sans toucher aux 175 appels, avec 45 fichiers sur 45 identiques au bit près.",
   ],
   [
     "Documents non structurés",
-    "Pipeline qui transforme 71 fichiers Word, PDF et PowerPoint en une table de 66 histoires uniques, anonymisée avec spaCy, puis analyse de l’Année 3 et recommandations pour un format de rapport standard.",
+    "Pipeline qui transforme 71 fichiers Word, PDF et PowerPoint en une table de 66 histoires uniques, anonymisée avec spaCy, et remplace environ 40 heures de lecture manuelle ; puis analyse de l’Année 3 et recommandations.",
   ],
 ];
 
@@ -171,9 +179,10 @@ export default function Experience() {
                 "spaCy",
                 "API REST",
                 "Microsoft Fabric",
+                "T-SQL",
                 "IBM Cognos",
                 "Git",
-                "SharePoint",
+                "Azure DevOps",
               ].map((tech) => (
                 <span key={tech}>{tech}</span>
               ))}
@@ -258,8 +267,40 @@ export default function Experience() {
                 </div>
               </div>
             </section>
+            <section className="internship-case" aria-labelledby="dataaccess-title">
+              <p className="eyebrow">{t("03 / CHANGER LA FONDATION SANS RIEN CASSER")}</p>
+              <h3 id="dataaccess-title">
+                {t("Remplacer la couche d’accès aux données, à résultat identique.")}
+              </h3>
+              <div className="internship-case-grid">
+                <div>
+                  <h4>{t("Le problème observé")}</h4>
+                  <p>
+                    {t(
+                      "La lecture et l’écriture des fichiers, en local comme dans Fabric, étaient codées dans un module interne de 589 lignes. L’équipe venait de les sortir dans une bibliothèque commune, réutilisable par d’autres projets, et le pipeline devait l’adopter sans rien changer à ses résultats.",
+                    )}
+                  </p>
+                </div>
+                <div>
+                  <h4>{t("Mon intervention")}</h4>
+                  <p>
+                    {t(
+                      "Un adaptateur de 84 lignes qui garde la même interface que l’ancien module, pour que les 175 appels du pipeline restent inchangés. J’ai aussi corrigé l’installation du dépôt partagé et documenté les dépendances.",
+                    )}
+                  </p>
+                </div>
+                <div>
+                  <h4>{t("Le résultat")}</h4>
+                  <p>
+                    {t(
+                      "Comparées à une exécution de référence, les 45 sorties et les 13 classeurs Excel sont identiques au bit près, et les 12 tests passent. Le changement a été proposé en revue avec une description complète.",
+                    )}
+                  </p>
+                </div>
+              </div>
+            </section>
             <section className="internship-case" aria-labelledby="stories-title">
-              <p className="eyebrow">{t("03 / DU TEXTE LIBRE À L’ANALYSE")}</p>
+              <p className="eyebrow">{t("04 / DU TEXTE LIBRE À L’ANALYSE")}</p>
               <h3 id="stories-title">
                 {t("71 fichiers hétérogènes, une seule table exploitable.")}
               </h3>
@@ -284,7 +325,7 @@ export default function Experience() {
                   <h4>{t("Le résultat")}</h4>
                   <p>
                     {t(
-                      "66 histoires uniques et anonymisées, l’analyse de l’Année 3 avec constats et graphiques, et des recommandations pour un format de rapport standard, présentées à ma gestionnaire.",
+                      "66 histoires uniques et anonymisées, environ 40 heures de lecture manuelle remplacées par une relance de quelques minutes, et l’analyse de l’Année 3 : 7 constats, des graphiques et 4 recommandations pour un format de rapport standard, présentés à ma gestionnaire.",
                     )}
                   </p>
                 </div>
@@ -294,7 +335,7 @@ export default function Experience() {
               className="internship-case"
               aria-labelledby="security-title"
             >
-              <p className="eyebrow">{t("04 / TRAVAILLER AVEC DES DONNÉES PROTÉGÉES")}</p>
+              <p className="eyebrow">{t("05 / TRAVAILLER AVEC DES DONNÉES PROTÉGÉES")}</p>
               <h3 id="security-title">
                 {t("La sécurité comme contrainte de conception.")}
               </h3>
@@ -306,7 +347,7 @@ export default function Experience() {
                 </p>
                 <p>
                   {t(
-                    "Mes tests reposent sur des données synthétiques, pour que l’équipe puisse les relancer sans risque, et les rapports de mes outils ne contiennent que des identifiants et des comptes.",
+                    "Mes tests reposent sur des données synthétiques, pour que l’équipe puisse les relancer sans risque. Pour préparer l’extracteur Fabric, j’ai exploré les tables en lecture seule, par leur catalogue uniquement, sans jamais afficher de lignes.",
                   )}
                 </p>
               </div>
@@ -315,7 +356,7 @@ export default function Experience() {
               <h4>{t("La suite, d’ici la fin du stage")}</h4>
               <p>
                 {t(
-                  "Brancher le pipeline sur le nouveau module d’accès aux données de l’équipe, écrire l’extracteur qui lit les données dans Fabric, puis réécrire deux étapes en PySpark et comparer leurs résultats et leurs temps avec la version pandas.",
+                  "Terminer l’extracteur qui lit les rapports dans les couches bronze et silver de Fabric (les 67 mesures d’un des deux rapports sont déjà retrouvées), réécrire deux étapes en PySpark en comparant résultats et temps avec pandas, et laisser un document de passation complet.",
                 )}
               </p>
             </div>
