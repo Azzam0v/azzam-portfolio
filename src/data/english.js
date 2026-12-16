@@ -117,8 +117,8 @@ export const english = {
   "AUTRES RÉALISATIONS / SITES VITRINES": "MORE WORK / SHOWCASE WEBSITES",
   "J’étudie le génie informatique à l’Université d’Ottawa, avec l’option gestion et entrepreneuriat. J’aime relier la technique à un besoin réel, puis suivre le produit au-delà de sa première version.":
     "I study Computer Engineering at the University of Ottawa, with the Management and Entrepreneurship option. I enjoy connecting technology to real needs and taking a product beyond its first release.",
-  "Overy m’a appris à développer et exploiter une plateforme avec une communauté et une équipe. Au CECCE, j’ai contribué à une base de code existante, aux pipelines de données et à l’optimisation d’une application Java. Avec RZO Sports, je poursuis cette démarche comme cofondateur et développeur full-stack.":
-    "Overy taught me to build and operate a platform with a community and a team. At CECCE, I contributed to an existing codebase, data pipelines and Java application optimization. At RZO Sports, I continue this work as a co-founder and full-stack developer.",
+  "Overy m’a appris à développer et exploiter une plateforme avec une communauté et une équipe. Au CECCE, j’ai contribué à une base de code existante, aux pipelines de données et à l’optimisation d’une application Java. À AAC, j’ai rendu des pipelines fiables et testés sur des données protégées du gouvernement fédéral. Avec RZO Sports, je poursuis cette démarche comme cofondateur et développeur full-stack.":
+    "Overy taught me to build and operate a platform with a community and a team. At CECCE, I contributed to an existing codebase, data pipelines and Java application optimization. At AAFC, I made data pipelines reliable and tested, on protected federal government data. At RZO Sports, I continue this work as a co-founder and full-stack developer.",
   "BACKEND / PRODUIT EN PRODUCTION": "BACKEND / PRODUCT IN PRODUCTION",
   "Fondateur & développeur principal": "Founder & Lead Developer",
   "D’un serveur Minecraft à une plateforme multijoueur monétisée.":
@@ -810,4 +810,100 @@ export const english = {
     "The official website",
   "Un site que j’ai créé en 2026, entièrement alimenté par le serveur : un plugin PHP exporte les données en JSON, un générateur statique en Python construit plus de 160 pages (classements, profils, Bourse en direct, wiki de 151 fiches), puis le site se reconstruit tout seul à chaque redémarrage.":
     "A site I built in 2026, fed entirely by the game server: a PHP plugin exports the data as JSON, a Python static-site generator builds 160+ pages (leaderboards, player profiles, a live market and a 151-page wiki), and the site rebuilds itself on every server restart.",
+  "Documents non structurés":
+    "Unstructured documents",
+  "Valider chaque citation":
+    "Validate each citation",
+  "Vérificateur de traçabilité des lignes, couvert par 9 tests pytest, pour le pipeline de qualité des données en 8 étapes de l’équipe, et correction des bugs qui bloquaient ses exécutions sur données synthétiques.":
+    "A record-lineage checker, covered by 9 pytest tests, for the team's 8-stage data-quality pipeline, plus fixes for the bugs that blocked its runs on synthetic data.",
+  "La suite, d’ici la fin du stage":
+    "Next, before the end of the internship",
+  "Si une jointure ou une fusion déplace une ligne vers un autre projet, le pipeline continue sans prévenir, et le résultat final est faux. Les données synthétiques de l’équipe ne pouvaient plus être régénérées : des lignes de scénario recevaient le même identifiant que leur ligne d’origine.":
+    "If a join or a merge moves a row to another project, the pipeline keeps running without warning, and the final result is wrong. The team's synthetic data could no longer be regenerated either: scenario rows were getting the same ID as their base row.",
+  "Aider l’équipe à migrer les données de rapports d’un programme agricole fédéral d’Oracle et IBM Cognos vers Microsoft Fabric, avec des pipelines Python fiables, testés et conformes aux règles de sécurité.":
+    "Helping the team migrate a federal agriculture program's reporting data from Oracle and IBM Cognos to Microsoft Fabric, with reliable, tested Python pipelines that follow security rules.",
+  "Novembre 2026":
+    "November 2026",
+  "Séparer des listes écrites à la main : citations collées, numérotation, lignes avec seulement une URL, mentions d’éditeurs et DOI.":
+    "Split hand-written lists: run-together citations, numbering, URL-only lines, publisher mentions and DOIs.",
+  "02 / TRACER CHAQUE LIGNE":
+    "02 / TRACE EVERY ROW",
+  "AAC":
+    "AAFC",
+  "Les provinces et territoires envoyaient leurs histoires de réussite en Word, PDF, PowerPoint ou texte, sans structure commune, avec des noms de personnes et d’entreprises à retirer.":
+    "Provinces and territories sent their success stories as Word, PDF, PowerPoint or text files, with no common structure, and with names of people and businesses that had to be removed.",
+  "Pousser le module dans le dépôt de l’équipe, sans données ni clé, et exporter les résultats pour les analystes.":
+    "Push the module to the team's repository, with no data or key, and export the results for the analysts.",
+  "Prouver qu’aucune étape n’abîme les données.":
+    "Proving that no stage damages the data.",
+  "Décembre 2026":
+    "December 2026",
+  "STAGE / INGÉNIERIE DES DONNÉES":
+    "INTERNSHIP / DATA ENGINEERING",
+  "Chaque ligne garde son identité, de la source à la sortie.":
+    "Every row keeps its identity, from source to output.",
+  "Livrer dans le dépôt":
+    "Ship to the repository",
+  "Un contrôle réutilisable sur les vraies données, dont le rapport ne contient que des identifiants et des comptes, et des données synthétiques qui tournent de nouveau de bout en bout. Les deux branches ont été proposées en revue.":
+    "A check the team can reuse on real data, with a report that holds only IDs and counts, and synthetic data that runs end to end again. Both branches went up for review.",
+  "Brancher le pipeline sur le nouveau module d’accès aux données de l’équipe, écrire l’extracteur qui lit les données dans Fabric, puis réécrire deux étapes en PySpark et comparer leurs résultats et leurs temps avec la version pandas.":
+    "Move the pipeline to the team's new data access module, write the extractor that reads data from Fabric, then rewrite two stages in PySpark and compare their results and runtimes with the pandas version.",
+  "CONTRIBUTION CONCRÈTE / INTÉGRITÉ DES DONNÉES":
+    "CONCRETE CONTRIBUTION / DATA INTEGRITY",
+  "Correspondance de 156 champs des anciens rapports IBM Cognos avec 711 colonnes Microsoft Fabric, dont 82 % trouvés automatiquement par un script de correspondance approximative.":
+    "Mapped 156 fields from legacy IBM Cognos reports to 711 Microsoft Fabric columns, 82% of them found automatically by a fuzzy-matching script.",
+  "Intégrité du pipeline principal":
+    "Integrity of the team's main pipeline",
+  "Pipeline qui transforme 71 fichiers Word, PDF et PowerPoint en une table de 66 histoires uniques, anonymisée avec spaCy, puis analyse de l’Année 3 et recommandations pour un format de rapport standard.":
+    "A pipeline that turns 71 Word, PDF and PowerPoint files into a table of 66 unique stories, anonymized with spaCy, followed by the Year 3 analysis and recommendations for a standard reporting format.",
+  "Comparer la citation à la fiche OpenAlex et lui donner un statut : validée, complétée automatiquement ou erreur à corriger.":
+    "Compare the citation with its OpenAlex record and give it a status: validated, auto-completed, or an error to fix.",
+  "Enrichir avec OpenAlex":
+    "Enrich with OpenAlex",
+  "Des listes écrites à la main, transformées en données vérifiées.":
+    "Hand-written lists, turned into verified data.",
+  "Les projets financés listaient leurs publications en texte libre, sans format commun. Il fallait les compter, les relier à une source fiable et repérer les erreurs.":
+    "Funded projects listed their publications as free text, with no common format. They had to be counted, linked to a reliable source, and checked for errors.",
+  "J’ai travaillé avec des données Protégé A et B, avec une cote de fiabilité obtenue par le ministère. Aucune table n’a quitté l’environnement sécurisé, et le dépôt ne contient ni données, ni cache, ni clé d’API.":
+    "I worked with Protected A and B data, with a reliability status granted by the department. No table ever left the secure environment, and the repository holds no data, cache or API key.",
+  "Un module de vérification qui compare les identifiants des fichiers bruts avec ceux des sorties de chaque étape, et une fonction qui compare deux exécutions. Neuf tests pytest couvrent les cas normaux et les vrais problèmes. J’ai aussi corrigé le générateur pour donner à chaque ligne de scénario un identifiant unique et stable.":
+    "A check module that compares the IDs in the raw files with those in each stage's outputs, and a function that compares two runs. Nine pytest tests cover both the normal cases and the real problems. I also fixed the generator so that every scenario row gets a unique, stable ID.",
+  "04 / TRAVAILLER AVEC DES DONNÉES PROTÉGÉES":
+    "04 / WORKING WITH PROTECTED DATA",
+  "01 / DES CITATIONS AUX DONNÉES":
+    "01 / FROM CITATIONS TO DATA",
+  "Pipeline Python qui découpe des listes de citations écrites à la main, les enrichit avec l’API REST d’OpenAlex et les valide : 248 publications pour 81 projets financés, 64 DOI retrouvés, environ 2 minutes au lieu d’une douzaine d’heures de recherche manuelle.":
+    "A Python pipeline that splits hand-written citation lists, enriches them with the OpenAlex REST API and validates them: 248 publications for 81 funded projects, 64 DOIs recovered, about 2 minutes instead of roughly 12 hours of manual lookup.",
+  "Découper les citations":
+    "Split the citations",
+  "Gouvernement fédéral, données Protégé B":
+    "Federal government, Protected B data",
+  "Stagiaire en ingénierie des données":
+    "Data Engineering Intern",
+  "Rechercher chaque publication par l’API REST, avec un cache local et une clé d’API gardée hors du code.":
+    "Look up each publication through the REST API, with a local cache and an API key kept out of the code.",
+  "71 fichiers hétérogènes, une seule table exploitable.":
+    "71 mixed files, one usable table.",
+  "Un pipeline relançable en une commande : lecture de tous les formats, extraction de la province, de la priorité et de l’année, détection des doublons, et caviardage des noms avec spaCy et une liste de corrections.":
+    "A pipeline that reruns in one command: it reads every format, extracts the province, priority and year, detects duplicates, and redacts names with spaCy and a corrections list.",
+  "Migration Cognos vers Fabric":
+    "Cognos to Fabric migration",
+  "Pipelines, tests, documents non structurés & sécurité":
+    "Pipelines, tests, unstructured documents & security",
+  "Approfondir mon stage à AAC":
+    "More on my AAFC internship",
+  "66 histoires uniques et anonymisées, l’analyse de l’Année 3 avec constats et graphiques, et des recommandations pour un format de rapport standard, présentées à ma gestionnaire.":
+    "66 unique, anonymized stories, the Year 3 analysis with findings and charts, and recommendations for a standard reporting format, presented to my manager.",
+  "Le pipeline de l’équipe nettoie et valide plusieurs années de données de projets en 8 étapes, avant sa migration vers Fabric. J’ai construit un vérificateur qui suit chaque ligne depuis les fichiers bruts jusqu’aux sorties prétraitées et taguées : il signale une ligne dupliquée, perdue, rattachée au mauvais projet ou apparue de nulle part, tout en acceptant les cas normaux comme les lignes découpées.":
+    "The team's pipeline cleans and validates several years of project data in 8 stages, ahead of its move to Fabric. I built a checker that follows every row from the raw files to the preprocessed and tagged outputs: it flags rows that are duplicated, dropped, attached to the wrong project or that come from nowhere, while accepting normal cases such as split rows.",
+  "Publications scientifiques":
+    "Scientific publications",
+  "Agriculture et Agroalimentaire Canada":
+    "Agriculture and Agri-Food Canada",
+  "La sécurité comme contrainte de conception.":
+    "Security as a design constraint.",
+  "Mes tests reposent sur des données synthétiques, pour que l’équipe puisse les relancer sans risque, et les rapports de mes outils ne contiennent que des identifiants et des comptes.":
+    "My tests run on synthetic data, so the team can rerun them safely, and my tools' reports contain only IDs and counts.",
+  "03 / DU TEXTE LIBRE À L’ANALYSE":
+    "03 / FROM FREE TEXT TO ANALYSIS",
 };

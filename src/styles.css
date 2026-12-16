@@ -2515,3 +2515,12 @@ a:not(.button):hover {
 .software-project .overy-visual {
   margin: 0 0 8px;
 }
+
+.experience-block + .experience-block {
+  margin-top: 72px;
+}
+@media (max-width: 760px) {
+  .experience-block + .experience-block {
+    margin-top: 48px;
+  }
+}

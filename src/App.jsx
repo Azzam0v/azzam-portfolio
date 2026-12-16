@@ -465,7 +465,7 @@ export default function App() {
                 </p>
                 <p>
                   {t(
-                    "Overy m’a appris à développer et exploiter une plateforme avec une communauté et une équipe. Au CECCE, j’ai contribué à une base de code existante, aux pipelines de données et à l’optimisation d’une application Java. Avec RZO Sports, je poursuis cette démarche comme cofondateur et développeur full-stack.",
+                    "Overy m’a appris à développer et exploiter une plateforme avec une communauté et une équipe. Au CECCE, j’ai contribué à une base de code existante, aux pipelines de données et à l’optimisation d’une application Java. À AAC, j’ai rendu des pipelines fiables et testés sur des données protégées du gouvernement fédéral. Avec RZO Sports, je poursuis cette démarche comme cofondateur et développeur full-stack.",
                   )}
                 </p>
                 <p>

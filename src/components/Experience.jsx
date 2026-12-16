@@ -23,6 +23,47 @@ const contributions = [
   ],
 ];
 
+// AAFC (AAC) internship, Nov.–Dec. 2026, from Azzam's internship log and work
+// notes. Protected B rules: only structure, counts and synthetic results here,
+// never the content of the data.
+const aacContributions = [
+  [
+    "Publications scientifiques",
+    "Pipeline Python qui découpe des listes de citations écrites à la main, les enrichit avec l’API REST d’OpenAlex et les valide : 248 publications pour 81 projets financés, 64 DOI retrouvés, environ 2 minutes au lieu d’une douzaine d’heures de recherche manuelle.",
+  ],
+  [
+    "Migration Cognos vers Fabric",
+    "Correspondance de 156 champs des anciens rapports IBM Cognos avec 711 colonnes Microsoft Fabric, dont 82 % trouvés automatiquement par un script de correspondance approximative.",
+  ],
+  [
+    "Intégrité du pipeline principal",
+    "Vérificateur de traçabilité des lignes, couvert par 9 tests pytest, pour le pipeline de qualité des données en 8 étapes de l’équipe, et correction des bugs qui bloquaient ses exécutions sur données synthétiques.",
+  ],
+  [
+    "Documents non structurés",
+    "Pipeline qui transforme 71 fichiers Word, PDF et PowerPoint en une table de 66 histoires uniques, anonymisée avec spaCy, puis analyse de l’Année 3 et recommandations pour un format de rapport standard.",
+  ],
+];
+
+const sriSteps = [
+  [
+    "Découper les citations",
+    "Séparer des listes écrites à la main : citations collées, numérotation, lignes avec seulement une URL, mentions d’éditeurs et DOI.",
+  ],
+  [
+    "Enrichir avec OpenAlex",
+    "Rechercher chaque publication par l’API REST, avec un cache local et une clé d’API gardée hors du code.",
+  ],
+  [
+    "Valider chaque citation",
+    "Comparer la citation à la fiche OpenAlex et lui donner un statut : validée, complétée automatiquement ou erreur à corriger.",
+  ],
+  [
+    "Livrer dans le dépôt",
+    "Pousser le module dans le dépôt de l’équipe, sans données ni clé, et exporter les résultats pour les analystes.",
+  ],
+];
+
 const pipelineSteps = [
   [
     "Partir du contrat d’API",
@@ -74,6 +115,214 @@ export default function Experience() {
           </p>
         </div>
       </div>
+      <div className="experience-block">
+        <article className="experience-card" aria-labelledby="aac-role">
+          <div className="experience-employer">
+            <div className="experience-monogram" aria-hidden="true">
+              AAC
+              <ArrowUpRight size={19} aria-hidden="true" />
+            </div>
+            <p className="experience-organization">
+              {t("Agriculture et Agroalimentaire Canada")}
+            </p>
+            <p className="experience-location">Ottawa, Ontario</p>
+            <p className="experience-period">
+              <time dateTime="2026-11">{t("Novembre 2026")}</time>
+              <span aria-hidden="true"> — </span>
+              <time dateTime="2026-12">{t("Décembre 2026")}</time>
+            </p>
+            <p className="experience-location">
+              {t("Gouvernement fédéral, données Protégé B")}
+            </p>
+            <a
+              className="experience-employer-link"
+              href="https://agriculture.canada.ca/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t("AAC")}
+              <ArrowUpRight size={14} />
+            </a>
+          </div>
+          <div className="experience-work">
+            <p className="eyebrow">{t("STAGE / INGÉNIERIE DES DONNÉES")}</p>
+            <h3 id="aac-role">{t("Stagiaire en ingénierie des données")}</h3>
+            <p className="experience-intro">
+              {t(
+                "Aider l’équipe à migrer les données de rapports d’un programme agricole fédéral d’Oracle et IBM Cognos vers Microsoft Fabric, avec des pipelines Python fiables, testés et conformes aux règles de sécurité.",
+              )}
+            </p>
+            <ul className="experience-contributions">
+              {aacContributions.map(([title, description]) => (
+                <li key={title}>
+                  <h4>{t(title)}</h4>
+                  <p>{t(description)}</p>
+                </li>
+              ))}
+            </ul>
+            <div
+              className="tags"
+              aria-label={t("Technologies utilisées pendant le stage")}
+            >
+              {[
+                "Python",
+                "pandas",
+                "pytest",
+                "spaCy",
+                "API REST",
+                "Microsoft Fabric",
+                "IBM Cognos",
+                "Git",
+                "SharePoint",
+              ].map((tech) => (
+                <span key={tech}>{tech}</span>
+              ))}
+            </div>
+          </div>
+        </article>
+        <div className="experience-highlight">
+          <p className="eyebrow">
+            {t("CONTRIBUTION CONCRÈTE / INTÉGRITÉ DES DONNÉES")}
+          </p>
+          <h3>{t("Chaque ligne garde son identité, de la source à la sortie.")}</h3>
+          <p>
+            {t(
+              "Le pipeline de l’équipe nettoie et valide plusieurs années de données de projets en 8 étapes, avant sa migration vers Fabric. J’ai construit un vérificateur qui suit chaque ligne depuis les fichiers bruts jusqu’aux sorties prétraitées et taguées : il signale une ligne dupliquée, perdue, rattachée au mauvais projet ou apparue de nulle part, tout en acceptant les cas normaux comme les lignes découpées.",
+            )}
+          </p>
+        </div>
+        <details className="engineering experience-details">
+          <summary>
+            <span>
+              {t("Approfondir mon stage à AAC")}
+              <small>
+                {t("Pipelines, tests, documents non structurés & sécurité")}
+              </small>
+            </span>
+            <Plus size={22} />
+          </summary>
+          <div className="engineering-content">
+            <section aria-labelledby="sri-title">
+              <p className="eyebrow">{t("01 / DES CITATIONS AUX DONNÉES")}</p>
+              <h3 id="sri-title">
+                {t("Des listes écrites à la main, transformées en données vérifiées.")}
+              </h3>
+              <p className="experience-detail-intro">
+                {t(
+                  "Les projets financés listaient leurs publications en texte libre, sans format commun. Il fallait les compter, les relier à une source fiable et repérer les erreurs.",
+                )}
+              </p>
+              <ol className="pipeline-steps">
+                {sriSteps.map(([title, text], index) => (
+                  <li key={title}>
+                    <span className="pipeline-number" aria-hidden="true">
+                      0{index + 1}
+                    </span>
+                    <div>
+                      <h4>{t(title)}</h4>
+                      <p>{t(text)}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </section>
+            <section className="internship-case" aria-labelledby="rowid-title">
+              <p className="eyebrow">{t("02 / TRACER CHAQUE LIGNE")}</p>
+              <h3 id="rowid-title">
+                {t("Prouver qu’aucune étape n’abîme les données.")}
+              </h3>
+              <div className="internship-case-grid">
+                <div>
+                  <h4>{t("Le problème observé")}</h4>
+                  <p>
+                    {t(
+                      "Si une jointure ou une fusion déplace une ligne vers un autre projet, le pipeline continue sans prévenir, et le résultat final est faux. Les données synthétiques de l’équipe ne pouvaient plus être régénérées : des lignes de scénario recevaient le même identifiant que leur ligne d’origine.",
+                    )}
+                  </p>
+                </div>
+                <div>
+                  <h4>{t("Mon intervention")}</h4>
+                  <p>
+                    {t(
+                      "Un module de vérification qui compare les identifiants des fichiers bruts avec ceux des sorties de chaque étape, et une fonction qui compare deux exécutions. Neuf tests pytest couvrent les cas normaux et les vrais problèmes. J’ai aussi corrigé le générateur pour donner à chaque ligne de scénario un identifiant unique et stable.",
+                    )}
+                  </p>
+                </div>
+                <div>
+                  <h4>{t("Le résultat")}</h4>
+                  <p>
+                    {t(
+                      "Un contrôle réutilisable sur les vraies données, dont le rapport ne contient que des identifiants et des comptes, et des données synthétiques qui tournent de nouveau de bout en bout. Les deux branches ont été proposées en revue.",
+                    )}
+                  </p>
+                </div>
+              </div>
+            </section>
+            <section className="internship-case" aria-labelledby="stories-title">
+              <p className="eyebrow">{t("03 / DU TEXTE LIBRE À L’ANALYSE")}</p>
+              <h3 id="stories-title">
+                {t("71 fichiers hétérogènes, une seule table exploitable.")}
+              </h3>
+              <div className="internship-case-grid">
+                <div>
+                  <h4>{t("Le problème observé")}</h4>
+                  <p>
+                    {t(
+                      "Les provinces et territoires envoyaient leurs histoires de réussite en Word, PDF, PowerPoint ou texte, sans structure commune, avec des noms de personnes et d’entreprises à retirer.",
+                    )}
+                  </p>
+                </div>
+                <div>
+                  <h4>{t("Mon intervention")}</h4>
+                  <p>
+                    {t(
+                      "Un pipeline relançable en une commande : lecture de tous les formats, extraction de la province, de la priorité et de l’année, détection des doublons, et caviardage des noms avec spaCy et une liste de corrections.",
+                    )}
+                  </p>
+                </div>
+                <div>
+                  <h4>{t("Le résultat")}</h4>
+                  <p>
+                    {t(
+                      "66 histoires uniques et anonymisées, l’analyse de l’Année 3 avec constats et graphiques, et des recommandations pour un format de rapport standard, présentées à ma gestionnaire.",
+                    )}
+                  </p>
+                </div>
+              </div>
+            </section>
+            <section
+              className="internship-case"
+              aria-labelledby="security-title"
+            >
+              <p className="eyebrow">{t("04 / TRAVAILLER AVEC DES DONNÉES PROTÉGÉES")}</p>
+              <h3 id="security-title">
+                {t("La sécurité comme contrainte de conception.")}
+              </h3>
+              <div className="investigation-story">
+                <p>
+                  {t(
+                    "J’ai travaillé avec des données Protégé A et B, avec une cote de fiabilité obtenue par le ministère. Aucune table n’a quitté l’environnement sécurisé, et le dépôt ne contient ni données, ni cache, ni clé d’API.",
+                  )}
+                </p>
+                <p>
+                  {t(
+                    "Mes tests reposent sur des données synthétiques, pour que l’équipe puisse les relancer sans risque, et les rapports de mes outils ne contiennent que des identifiants et des comptes.",
+                  )}
+                </p>
+              </div>
+            </section>
+            <div className="experience-takeaway">
+              <h4>{t("La suite, d’ici la fin du stage")}</h4>
+              <p>
+                {t(
+                  "Brancher le pipeline sur le nouveau module d’accès aux données de l’équipe, écrire l’extracteur qui lit les données dans Fabric, puis réécrire deux étapes en PySpark et comparer leurs résultats et leurs temps avec la version pandas.",
+                )}
+              </p>
+            </div>
+          </div>
+        </details>
+      </div>
+      <div className="experience-block">
       <article className="experience-card" aria-labelledby="cecce-role">
         <div className="experience-employer">
           <div className="experience-monogram" aria-hidden="true">
@@ -281,6 +530,7 @@ export default function Experience() {
           </div>
         </div>
       </details>
+      </div>
     </section>
   );
 }
