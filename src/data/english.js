@@ -940,4 +940,70 @@ export const english = {
     "My tests run on synthetic data, so the team can rerun them safely. To prepare the Fabric extractor, I explored the tables read-only, through their catalog alone, without ever displaying rows.",
   "Terminer l’extracteur qui lit les rapports dans les couches bronze et silver de Fabric (les 67 mesures d’un des deux rapports sont déjà retrouvées), réécrire deux étapes en PySpark en comparant résultats et temps avec pandas, et laisser un document de passation complet.":
     "Finish the extractor that reads the reports from Fabric's bronze and silver layers (all 67 measures of one of the two reports are already mapped), rewrite two stages in PySpark while comparing results and runtimes with pandas, and leave a complete handoff document.",
+  "ROBOTIQUE / STATION SOL / CAPSTONE":
+    "ROBOTICS / GROUND STATION / CAPSTONE",
+  "Suivre une mission de recherche, sans jamais piloter le drone.":
+    "Following a search mission, without ever flying the drone.",
+  "Un projet de fin d’études mené à cinq : ARDus, un drone autonome de recherche et sauvetage qui balaie une zone et repère les victimes avec une caméra thermique. J’ai conçu et développé sa station sol, Mission Control : une application web React et un serveur Node.js pour planifier la recherche, vérifier que le drone est prêt, suivre la mission en direct et revoir le vol.":
+    "A five-person capstone project: ARDus, an autonomous search-and-rescue drone that sweeps an area and finds victims with a thermal camera. I designed and built its ground station, Mission Control: a React web app and a Node.js server to plan the search, check that the drone is ready, follow the mission live and review the flight.",
+  "vérifications contre le vrai logiciel PX4 (SITL)":
+    "checks against the real PX4 software (SITL)",
+  "vérifications de bout en bout dans un navigateur":
+    "end-to-end checks in a browser",
+  "tests du serveur":
+    "server tests",
+  "écrans, du plan à la revue du vol":
+    "screens, from planning to flight review",
+  "sources de données, une seule interface":
+    "data sources, one interface",
+  "problèmes d’intégration relevés pour l’équipe":
+    "integration issues raised for the team",
+  "SÉCURITÉ":
+    "SAFETY",
+  "Une interface qui ne pilote pas":
+    "An interface that doesn't fly",
+  "Le logiciel de bord vole déjà en mode Offboard et le pilote garde la radiocommande. Pour éviter un second canal de commande, l’interface planifie, surveille et documente. Seuls Retour au point de départ et Atterrissage existent, en urgence, avec une confirmation en deux clics, et c’est le serveur qui applique ces règles.":
+    "The onboard software already flies in Offboard mode and the pilot keeps the RC transmitter. To avoid a second command channel, the interface plans, monitors and documents. Only Return to Launch and Land exist, as emergency commands with a two-click confirmation, and the server enforces these rules.",
+  "FIABILITÉ":
+    "RELIABILITY",
+  "Perdre la liaison sans perdre le drone":
+    "Losing the link without losing the drone",
+  "Si la télémétrie se coupe, le drone continue sa mission. L’interface affiche une bannière rouge avec un compteur, grise les données de plus de 2 secondes, garde la dernière position connue et se reconnecte seule.":
+    "If telemetry drops, the drone keeps flying its mission. The interface shows a red banner with a counter, greys out data older than 2 seconds, keeps the last known position and reconnects on its own.",
+  "INTÉGRATION":
+    "INTEGRATION",
+  "Avancer sans attendre le matériel":
+    "Moving forward without waiting for hardware",
+  "Un simulateur qui reprend les fichiers de configuration et les noms de messages de l’équipe a permis de développer l’interface en parallèle du drone. La liaison MAVLink a ensuite été validée contre le vrai logiciel PX4 en simulation, dans Docker.":
+    "A simulator that reuses the team's configuration files and message names let me build the interface in parallel with the drone. The MAVLink link was then validated against the real PX4 software in simulation, in Docker.",
+  "Planification : zone dessinée sur une carte satellite, balayage en allers-retours calculé à partir de l’empreinte de la caméra thermique, aperçu du trajet et refus de tout plan à plus de 500 m du point de départ.":
+    "Planning: the area is drawn on a satellite map, a lawnmower pattern is computed from the thermal camera's footprint, the path is previewed, and any plan more than 500 m from home is refused.",
+  "Pré-vol : liste de contrôle en direct (liaison, PX4, GPS, radiocommande, batteries, caméras) qui bloque le départ tant qu’un point est rouge.":
+    "Pre-flight: a live checklist (link, PX4, GPS, RC, batteries, cameras) that blocks the start while any item is red.",
+  "Suivi en direct : position, trajet, état de mission, batteries et cibles détectées, avec l’âge de chaque donnée affiché.":
+    "Live tracking: position, path, mission state, batteries and detected targets, with the age of every value shown.",
+  "Revue après le vol : zone réellement couverte, cibles trouvées, rapport imprimable et export CSV pour l’équipe de secours.":
+    "Post-flight review: the area actually covered, targets found, a printable report and a CSV export for the rescue team.",
+  "Serveur Node.js avec trois sources interchangeables : simulateur, MAVLink en lecture seule par la radio SiK, et ROS 2 par rosbridge.":
+    "A Node.js server with three interchangeable sources: a simulator, read-only MAVLink over the SiK radio, and ROS 2 through rosbridge.",
+  "Exigences, conception et validation rédigées dans le rapport final de l’équipe.":
+    "Requirements, design and validation written up in the team's final report.",
+  "ARDus est le projet de fin d’études de notre équipe de cinq : un drone autonome (Holybro X500, Pixhawk 6C sous PX4, Raspberry Pi 5 sous ROS 2) qui cherche des victimes avec une caméra thermique et une caméra visible.":
+    "ARDus is our five-person team's capstone project: an autonomous drone (Holybro X500, Pixhawk 6C running PX4, Raspberry Pi 5 running ROS 2) that searches for victims with a thermal camera and a visible-light camera.",
+  "Mon rôle : la station sol":
+    "My role: the ground station",
+  "J’ai défini les exigences et les maquettes de l’interface au rapport de mi-session, puis développé l’application : 4 écrans, la politique de commandes, l’enregistrement des vols et le rapport de mission. J’ai aussi construit le simulateur qui imite la pile logicielle du drone.":
+    "I defined the interface's requirements and wireframes in the midterm report, then built the app: 4 screens, the command policy, flight recording and the mission report. I also built the simulator that mirrors the drone's software stack.",
+  "Comment je l’ai vérifiée":
+    "How I verified it",
+  "19 tests du serveur, puis un navigateur automatisé qui fait une mission complète comme un opérateur (106 vérifications), et enfin 33 vérifications sur 33 contre PX4 en simulation, où l’affichage de l’interface est comparé en continu à l’état réel de l’autopilote. Les tests ont aussi permis de trouver et corriger 2 vrais bugs.":
+    "19 server tests, then an automated browser that flies a full mission like an operator (106 checks), and finally 33 of 33 checks against PX4 in simulation, where the interface's display is compared continuously with the autopilot's real state. The tests also caught 2 real bugs, which I fixed.",
+  "Ce que j’ai apporté à l’équipe":
+    "What I brought to the team",
+  "En intégrant l’interface, j’ai relevé 5 problèmes d’intégration entre sous-groupes (paramètres de sécurité de PX4, format des détections du FPGA, choix de la carte FPGA, démarrage d’une mission depuis l’interface, format des fichiers de vol) et proposé les interfaces à construire.":
+    "While integrating the interface, I raised 5 integration issues between sub-teams (PX4 safety parameters, the FPGA detection format, the choice of FPGA board, starting a mission from the interface, the flight file format) and proposed the interfaces to build.",
+  "La suite":
+    "Next steps",
+  "L’interface fonctionne en simulation et contre PX4 en simulation. Le branchement au Raspberry Pi et au vrai drone est prévu à la session d’hiver, avec un test au banc sans hélices puis un test en vol. Les détections montrées en démo sont encore simulées.":
+    "The interface works in simulation and against PX4 in simulation. Connecting it to the Raspberry Pi and the real drone is planned for the winter term, with a props-off bench test and then a flight test. The detections shown in the demo are still simulated.",
 };
