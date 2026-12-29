@@ -2,8 +2,8 @@
 // the English version can read naturally instead of translating word by word.
 export const english = {
   "Un réseau de serveurs Minecraft Bedrock que j’ai fondé et développé, avec une équipe de plus de 50 personnes au fil du projet. J’ai aussi réalisé des graphismes et des modèles 3D pour le serveur.": "A network of Minecraft Bedrock servers I founded and built, with a team of 50+ people over the life of the project. I also created graphics and 3D models for the server.",
-  "Huit plugins PHP, plus de 5 000 commits": "Eight PHP plugins, 5,000+ commits",
-  "Avec un autre développeur, j’ai construit le cœur du serveur sur PocketMine : îles, raids, boss, quêtes, pêche, marché entre joueurs et classements. J’ai aussi codé la Bourse, où les prix montent et descendent selon les ventes des joueurs.": "With another developer, I built the core of the server on PocketMine: islands, raids, bosses, quests, fishing, a player marketplace and leaderboards. I also coded the stock exchange, where prices rise and fall with what players sell.",
+  "Huit plugins PHP, plus de 5 000 commits en équipe": "Eight PHP plugins, 5,000+ team commits",
+  "J’ai signé près de 1 200 commits dans les quatre plugins principaux, développés sur PocketMine : lobby, minions, trophées, caisses de récompenses, quêtes et pêche. J’ai aussi codé la Bourse, où les prix montent et descendent selon les ventes des joueurs.": "I authored nearly 1,200 commits in the four main plugins, built on PocketMine: lobby, minions, trophies, reward crates, quests and fishing. I also coded the stock exchange, where prices rise and fall with what players sell.",
   "Cohérence des données": "Data consistency",
   "Performance temps réel": "Real-time performance",
   "Exploitation en production": "Production operations",

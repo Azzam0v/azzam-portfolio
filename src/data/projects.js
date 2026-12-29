@@ -108,7 +108,7 @@ export const softwareProjects = [
     headline:
       "D’un serveur Minecraft à un réseau multijoueur classé jusqu’au 7e rang mondial.",
     description: "Un réseau de serveurs Minecraft Bedrock que j’ai fondé et développé, avec une équipe de plus de 50 personnes au fil du projet. J’ai aussi réalisé des graphismes et des modèles 3D pour le serveur.",
-    plugins: ["Huit plugins PHP, plus de 5 000 commits", "Avec un autre développeur, j’ai construit le cœur du serveur sur PocketMine : îles, raids, boss, quêtes, pêche, marché entre joueurs et classements. J’ai aussi codé la Bourse, où les prix montent et descendent selon les ventes des joueurs."],
+    plugins: ["Huit plugins PHP, plus de 5 000 commits en équipe", "J’ai signé près de 1 200 commits dans les quatre plugins principaux, développés sur PocketMine : lobby, minions, trophées, caisses de récompenses, quêtes et pêche. J’ai aussi codé la Bourse, où les prix montent et descendent selon les ventes des joueurs."],
     technologies: ["PHP", "PocketMine", "Java", "MySQL", "Node.js", "Linux"],
     results: [
       [
