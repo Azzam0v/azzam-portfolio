@@ -179,7 +179,7 @@ export const english = {
   "INTÉGRATION": "INTEGRATION",
   "Avancer sans attendre le matériel": "Moving forward without waiting for hardware",
   "La suite": "Next steps",
-  "Un réseau de serveurs Minecraft Bedrock que j’ai fondé et développé : données partagées, matchmaking et boutique automatisée, avec une équipe de plus de 50 personnes au fil du projet.": "A network of Minecraft Bedrock servers I founded and built: shared data, matchmaking and an automated store, with a team of 50+ people over the life of the project.",
+  "Un réseau de serveurs Minecraft Bedrock que j’ai fondé, avec une équipe de plus de 50 personnes au fil du projet. Avec un autre développeur, j’ai codé à la main ses plugins en PHP pour PocketMine, dont un plugin central (core) qui réunit une grande partie des fonctions du serveur.": "A network of Minecraft Bedrock servers I founded, with a team of 50+ people over the life of the project. With another developer, I hand-coded its PHP plugins for PocketMine, including a core plugin that brings together much of the server’s functionality.",
   "joueurs accueillis, jusqu’à 200 en même temps": "players welcomed, up to 200 at once",
   "de ventes, et 1 acheteur sur 2 revient": "in sales, and 1 in 2 buyers comes back",
   "Les écritures d’un même joueur passent une à la fois, même quand il change de serveur.": "Writes for the same player go through one at a time, even when they switch servers.",

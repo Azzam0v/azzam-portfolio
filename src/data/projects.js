@@ -107,8 +107,8 @@ export const softwareProjects = [
     role: "Fondateur & développeur principal",
     headline:
       "D’un serveur Minecraft à un réseau multijoueur classé jusqu’au 7e rang mondial.",
-    description: "Un réseau de serveurs Minecraft Bedrock que j’ai fondé et développé : données partagées, matchmaking et boutique automatisée, avec une équipe de plus de 50 personnes au fil du projet.",
-    technologies: ["Java", "PHP", "MySQL", "Node.js", "Linux"],
+    description: "Un réseau de serveurs Minecraft Bedrock que j’ai fondé, avec une équipe de plus de 50 personnes au fil du projet. Avec un autre développeur, j’ai codé à la main ses plugins en PHP pour PocketMine, dont un plugin central (core) qui réunit une grande partie des fonctions du serveur.",
+    technologies: ["PHP", "PocketMine", "Java", "MySQL", "Node.js", "Linux"],
     results: [
       [
         "#7",
