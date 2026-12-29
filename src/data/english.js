@@ -1,6 +1,9 @@
 // French is the editorial source. Keep complete sentences together so that
 // the English version can read naturally instead of translating word by word.
 export const english = {
+  "Un réseau de serveurs Minecraft Bedrock que j’ai fondé et développé, avec une équipe de plus de 50 personnes au fil du projet. J’ai aussi réalisé des graphismes et des modèles 3D pour le serveur.": "A network of Minecraft Bedrock servers I founded and built, with a team of 50+ people over the life of the project. I also created graphics and 3D models for the server.",
+  "Huit plugins PHP, plus de 5 000 commits": "Eight PHP plugins, 5,000+ commits",
+  "Avec un autre développeur, j’ai construit le cœur du serveur sur PocketMine : îles, raids, boss, quêtes, pêche, marché entre joueurs et classements. J’ai aussi codé la Bourse, où les prix montent et descendent selon les ventes des joueurs.": "With another developer, I built the core of the server on PocketMine: islands, raids, bosses, quests, fishing, a player marketplace and leaderboards. I also coded the stock exchange, where prices rise and fall with what players sell.",
   "Cohérence des données": "Data consistency",
   "Performance temps réel": "Real-time performance",
   "Exploitation en production": "Production operations",
@@ -179,7 +182,6 @@ export const english = {
   "INTÉGRATION": "INTEGRATION",
   "Avancer sans attendre le matériel": "Moving forward without waiting for hardware",
   "La suite": "Next steps",
-  "Un réseau de serveurs Minecraft Bedrock que j’ai fondé, avec une équipe de plus de 50 personnes au fil du projet. Avec un autre développeur, j’ai codé à la main ses plugins en PHP pour PocketMine, dont un plugin central (core) qui réunit une grande partie des fonctions du serveur.": "A network of Minecraft Bedrock servers I founded, with a team of 50+ people over the life of the project. With another developer, I hand-coded its PHP plugins for PocketMine, including a core plugin that brings together much of the server’s functionality.",
   "joueurs accueillis, jusqu’à 200 en même temps": "players welcomed, up to 200 at once",
   "de ventes, et 1 acheteur sur 2 revient": "in sales, and 1 in 2 buyers comes back",
   "Les écritures d’un même joueur passent une à la fois, même quand il change de serveur.": "Writes for the same player go through one at a time, even when they switch servers.",

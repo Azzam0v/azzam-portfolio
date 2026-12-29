@@ -36,6 +36,12 @@ export default function SoftwareProjects() {
               </div>
             ))}
           </dl>
+          {project.plugins && (
+            <div className="software-leadership">
+              <h4>{project.plugins[0]}</h4>
+              <p className="muted">{project.plugins[1]}</p>
+            </div>
+          )}
           {project.showcase && (
             <div className="software-site">
               <h4>{project.showcase.title}</h4>
@@ -78,12 +84,6 @@ export default function SoftwareProjects() {
                 ))}
               </div>
             </>
-          )}
-          {project.leadership && (
-            <div className="software-leadership">
-              <h4>{t("Produit et leadership")}</h4>
-              <p className="muted">{project.leadership}</p>
-            </div>
           )}
           {project.contributions && (
             <ul className="software-contributions">

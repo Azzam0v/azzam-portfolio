@@ -2553,3 +2553,11 @@ a:not(.button):hover {
 .software-site .product-shots img {
   aspect-ratio: 1424/675;
 }
+
+.software-leadership h4 {
+  font-size: 21px;
+  letter-spacing: -0.5px;
+}
+.software-leadership .muted {
+  font-size: 13px;
+}
