@@ -5,10 +5,8 @@ import {
   ArrowUp,
   ArrowUpRight,
   Check,
-  Code2,
   FileText,
   Github,
-  Layers3,
   Linkedin,
   MapPin,
   Menu,
@@ -228,7 +226,7 @@ export default function App() {
                 </h3>
                 <p>
                   {t(
-                    "Les joueurs réservent un terrain, remplissent leur partie et partagent les frais. Les complexes sportifs d’Ottawa–Gatineau gèrent agenda, équipe et paiements, sans abonnement. Un site, une API et une app mobile.",
+                    "Réserver un terrain, compléter son équipe et partager les frais, parmi 20 complexes et plus de 160 terrains de la région d’Ottawa. Un site, une API et une app mobile en préparation.",
                   )}
                 </p>
                 <div className="rzo-actions">
@@ -299,43 +297,11 @@ export default function App() {
                   <br />
                   {t("de programmation.")}
                 </h3>
-                <div className="founder-note">
-                  {t("Un problème réel.")}
-                  <br />
-                  {t("Deux cofondateurs.")}
-                  <br />
-                  {t("Une entreprise incorporée.")}
-                </div>
               </div>
               <div>
                 <p className="muted">
                   {t(
-                    "Avec mon cofondateur Mehdi Semmar, nous avons rencontré des gestionnaires de complexes sportifs pour comprendre leurs problèmes de réservation, de paiement et d’organisation. Ces échanges ont conduit à une plateforme commune pour les joueurs et les complexes.",
-                  )}
-                </p>
-                <p className="muted">
-                  {t(
-                    "Le prototype est devenu un produit composé d’un site web, d’une API et d’une application mobile. RZO Sports est aujourd’hui une entreprise incorporée, avec un modèle sans abonnement pour les complexes : des frais de service de 1 % sont ajoutés au prix payé par les joueurs.",
-                  )}
-                </p>
-              </div>
-            </div>
-            <div className="milestones">
-              <div>
-                <span className="milestone-value">{t("Startup Garage")}</span>
-                <h4>{t("De l’idée au modèle d’affaires")}</h4>
-                <p>
-                  {t(
-                    "Accélérateur de l’Université d’Ottawa : étude de marché, plan d’affaires et identité de marque.",
-                  )}
-                </p>
-              </div>
-              <div>
-                <span className="milestone-value">{t("2 / 40")}</span>
-                <h4>{t("Au concours de pitch")}</h4>
-                <p>
-                  {t(
-                    "Deuxième place sur 40 équipes, devant un jury de quatre investisseurs.",
+                    "Avec mon cofondateur Mehdi Semmar, nous sommes partis des problèmes de réservation des joueurs et des complexes sportifs. Le prototype est devenu une entreprise incorporée, passée par l’accélérateur Startup Garage de l’Université d’Ottawa et classée 2e sur 40 équipes à son concours de pitch.",
                   )}
                 </p>
               </div>
@@ -419,7 +385,7 @@ export default function App() {
           <div className="sites-heading">
             <div>
               <p className="eyebrow">
-                {t("AUTRES RÉALISATIONS / SITES CLIENTS")}
+                {t("AZZAM STUDIO / SITES CLIENTS")}
               </p>
               <h3>
                 {t("Des univers qui")}
@@ -428,11 +394,17 @@ export default function App() {
               </h3>
             </div>
             <p>
-              {t("Identité visuelle, contenu et parcours.")}
+              {t("Mon studio web pour les commerces de la région :")}
               <br />
-              {t("Des sites légers, avec des interactions ciblées")}
+              {t("de la vitrine à la plateforme complète, hébergement compris.")}
               <br />
-              {t("et un parcours clair vers la réservation ou l’achat.")}
+              <a
+                href="https://azzamstudio.ca/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                azzamstudio.ca <ArrowUpRight size={14} aria-hidden="true" />
+              </a>
             </p>
           </div>
           <div className="sites-grid">
@@ -465,11 +437,6 @@ export default function App() {
                 </p>
                 <p>
                   {t(
-                    "Overy m’a appris à développer et exploiter une plateforme avec une communauté et une équipe. Au CECCE, j’ai contribué à une base de code existante, aux pipelines de données et à l’optimisation d’une application Java. À AAC, j’ai rendu des pipelines fiables et testés sur des données protégées du gouvernement fédéral. Avec RZO Sports, je poursuis cette démarche comme cofondateur et développeur full-stack.",
-                  )}
-                </p>
-                <p>
-                  {t(
                     "Je souhaite rejoindre une équipe où je peux contribuer à des produits utiles, apprendre au contact d’autres développeurs et prendre des responsabilités concrètes.",
                   )}
                 </p>
@@ -477,37 +444,6 @@ export default function App() {
                   {t("Faisons connaissance sur LinkedIn")}
                 </ExternalLink>
               </div>
-            </div>
-            <div className="skills-grid">
-              {[
-                [
-                  Code2,
-                  "01",
-                  "Soigner l’interface",
-                  "React, JavaScript, HTML et CSS. Des parcours responsives, une hiérarchie claire et une attention au clavier.",
-                ],
-                [
-                  Layers3,
-                  "02",
-                  "Structurer le produit",
-                  "Java, Spring Boot, API REST et MySQL. Relier l’expérience utilisateur à une logique métier cohérente.",
-                ],
-                [
-                  Users,
-                  "03",
-                  "Partir du besoin",
-                  "Comprendre le contexte, choisir les bons outils et améliorer le produit à partir de situations concrètes.",
-                ],
-              ].map(([Icon, n, title, text]) => (
-                <div key={n}>
-                  <div className="skill-top">
-                    <Icon size={23} />
-                    <span>{n}</span>
-                  </div>
-                  <h3>{t(title)}</h3>
-                  <p>{t(text)}</p>
-                </div>
-              ))}
             </div>
           </div>
         </section>

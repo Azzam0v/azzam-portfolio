@@ -36,7 +36,6 @@ export default function SoftwareProjects() {
               </div>
             ))}
           </dl>
-          {project.id === "overy" && <OveryVisual />}
           {project.challenges && (
             <>
               <p className="eyebrow software-subtitle">
@@ -92,6 +91,7 @@ export default function SoftwareProjects() {
               </span>
               <Plus size={19} aria-hidden="true" />
             </summary>
+            {project.id === "overy" && <OveryVisual />}
             <div className="details-content software-details">
               {project.details.map(([title, text]) => (
                 <div key={title}>

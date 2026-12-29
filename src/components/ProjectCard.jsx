@@ -1,5 +1,5 @@
 import { useLanguage } from "../i18n";
-import { ArrowUpRight, Plus } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 export default function ProjectCard({ project }) {
   const { t } = useLanguage();
@@ -51,19 +51,6 @@ export default function ProjectCard({ project }) {
           </a>
         )}
       </div>
-      <details className="project-details">
-        <summary>
-          {t("Dans les coulisses du projet")} <Plus size={19} />
-        </summary>
-        <div className="details-content">
-          {project.details.map(([title, text]) => (
-            <div key={title}>
-              <h4>{title}</h4>
-              <p>{text}</p>
-            </div>
-          ))}
-        </div>
-      </details>
     </article>
   );
 }
