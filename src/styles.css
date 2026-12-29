@@ -2536,3 +2536,20 @@ a:not(.button):hover {
     gap: 18px;
   }
 }
+
+.software-site {
+  margin: 30px 0;
+}
+.software-site h4 {
+  font-size: 21px;
+  letter-spacing: -0.5px;
+  margin-bottom: 10px;
+}
+.software-site > .muted {
+  max-width: 720px;
+  margin-bottom: 22px;
+  font-size: 13px;
+}
+.software-site .product-shots img {
+  aspect-ratio: 1424/675;
+}

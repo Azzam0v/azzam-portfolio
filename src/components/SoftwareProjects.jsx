@@ -36,6 +36,33 @@ export default function SoftwareProjects() {
               </div>
             ))}
           </dl>
+          {project.showcase && (
+            <div className="software-site">
+              <h4>{project.showcase.title}</h4>
+              <p className="muted">{project.showcase.text}</p>
+              <div className="product-shots">
+                {project.showcase.shots.map((shot) => (
+                  <figure key={shot.image}>
+                    <a
+                      href={`${import.meta.env.BASE_URL}${shot.image}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${t("Agrandir la capture")} : ${shot.caption}`}
+                    >
+                      <img
+                        src={`${import.meta.env.BASE_URL}${shot.image}`}
+                        alt={shot.alt}
+                        width="1424"
+                        height="675"
+                        loading="lazy"
+                      />
+                    </a>
+                    <figcaption>{shot.caption}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            </div>
+          )}
           {project.challenges && (
             <>
               <p className="eyebrow software-subtitle">
@@ -100,34 +127,6 @@ export default function SoftwareProjects() {
                 </div>
               ))}
             </div>
-            {project.showcase && (
-              <figure className="software-showcase">
-                <a
-                  href={`${import.meta.env.BASE_URL}${project.showcase.image}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={t("Agrandir la capture de la boutique Overy")}
-                >
-                  <img
-                    src={`${import.meta.env.BASE_URL}${project.showcase.image}`}
-                    alt={project.showcase.alt}
-                    width="390"
-                    height="1000"
-                    loading="lazy"
-                  />
-                </a>
-                <figcaption>
-                  <p className="eyebrow">{t("LE PRODUIT EN IMAGES")}</p>
-                  <h4>{project.showcase.title}</h4>
-                  <p className="muted">{project.showcase.text}</p>
-                  <p className="showcase-caption">{project.showcase.caption}</p>
-                  <span className="showcase-zoom">
-                    {t("Cliquer sur la capture pour l’agrandir")}{" "}
-                    <ArrowUpRight size={15} aria-hidden="true" />
-                  </span>
-                </figcaption>
-              </figure>
-            )}
           </details>
         </article>
       ))}

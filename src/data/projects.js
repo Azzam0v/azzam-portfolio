@@ -149,18 +149,22 @@ export const softwareProjects = [
       },
     ],
     showcase: {
-      image: "images/overy-shop-mobile.jpg",
-      alt: "Capture mobile de la boutique Overy sur Tebex : présentation des OveryCoins et offre de 500 pièces.",
-      title: "Une boutique reliée à l’expérience de jeu.",
-      text: "Les joueurs achètent des OveryCoins sur la boutique Tebex, puis les utilisent en jeu pour obtenir des grades, des clés et des éléments de personnalisation. La boutique annonce une livraison automatique sur le serveur à partir du pseudo renseigné.",
-      caption: "Boutique Tebex · capture mobile du 17 septembre 2026",
+      title: "Un site relié au serveur en temps réel.",
+      text: "J’ai créé overymc.fr, connecté au VPS du serveur de jeu. Chaque joueur y suit son niveau, sa fortune, ses métiers et son classement. On y voit aussi les joueurs en ligne et les prix du marché du jeu, mis à jour toutes les 5 minutes.",
+      shots: [
+        {
+          image: "images/overy-site-home.webp",
+          alt: "Accueil du site Overy, avec le nombre de joueurs en ligne.",
+          caption: "Accueil, avec les joueurs en ligne",
+        },
+        {
+          image: "images/overy-site-player.webp",
+          alt: "Profil d’un joueur sur le site Overy : niveau, prestige, fortune, temps de jeu et métiers.",
+          caption: "Profil d’un joueur (pseudo masqué)",
+        },
+      ],
     },
-    details: [
-      [
-        "Le site officiel",
-        "Un site créé en 2026 et alimenté par le serveur : plus de 160 pages (classements, profils, wiki) reconstruites à chaque redémarrage."
-      ]
-    ],
+    details: [],
   },
   {
     id: "capstone",
